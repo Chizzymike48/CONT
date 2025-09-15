@@ -8,6 +8,7 @@ body{
     padding: 0 4%;
   /* font-family: 'Poppins', sans-serif; */
 
+      /*  header*/
 }
 .item{
     display: flex;
@@ -38,7 +39,7 @@ body{
     display: flex;
     gap: 30px;
 }
-
+              /* main */
 .hero{
     background-image: url('./Assets/images/Rectangle\ 1.png');
     background-size: cover;
@@ -53,6 +54,7 @@ body{
     margin-top: 20px;
     margin-bottom: -60px;
 }
+
 .item_5{
     display: flex;
     flex-direction: row;
@@ -165,14 +167,13 @@ body{
     white-space: nowrap;
     line-height: 25px;
 }
+/* footer */
 .foot{
     background: #FFFFFF;
     display: flex;
     justify-content: space-between;
     padding: 10px;
     line-height: 45px;
-
-  
 }
 .footer2{
     margin-bottom: 50px;
