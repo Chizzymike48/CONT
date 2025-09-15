@@ -1,0 +1,204 @@
+/* reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 0 4%;
+  /* font-family: 'Poppins', sans-serif; */
+
+}
+.item{
+    display: flex;
+    flex-direction: row;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    overflow: hidden;
+}
+.item_1{
+    display: flex;
+    flex-direction: row;
+}
+.item_1 img{
+    object-fit: none;
+}
+.item_2{
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+}
+.item_2 a{
+    text-decoration: none;
+    color: black;
+}
+.item_3{
+    display: flex;
+    gap: 30px;
+}
+
+.hero{
+    background-image: url('./Assets/images/Rectangle\ 1.png');
+    background-size: cover;
+    width: 1163px;
+    height: 316px;
+    
+}
+.item_4{
+    position: relative;
+    bottom: 260px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: -60px;
+}
+.item_5{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+.item_6{
+    display: flex;
+    padding: 20x;
+    
+}
+.one{
+    padding: 50px;
+    list-style: none;
+
+}
+.one h1{
+    line-height: 80px;
+    margin-top: -60px;
+}
+.one input{
+    width: 453px;
+    height: 50px;
+    top: 25px;
+    left: 176;
+    border-radius: 10px;
+    border: 1px solid;
+}
+.names{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+.names p{
+    padding-bottom: 15px;
+}
+.names input{
+    width: 211px;
+    height: 60px;
+}
+.two{
+    margin: 0 auto;
+    justify-content: space-between;
+    width: 470px;
+    display: flex;
+    line-height: 30px;
+    padding: 70px 0 15px 0;
+    border-bottom: 1px solid #ccc ;
+}
+.three{
+    padding-left: 100px;
+}
+.four{
+    padding: 10px 0 0 75px;
+    line-height: 30px;
+    text-wrap: wrap;
+}
+.five input{
+     width: 318px;
+    height: 50px;
+    text-align: center;
+    radius: 15px;
+}
+.five{
+    align-items: center;
+    padding-left: 100px;
+}
+.item8{
+    background-color: #FAF3EA;
+    display: flex;
+    flex-direction: row;
+    padding: 50px;
+    gap: 100px;
+}
+.cup{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    object-fit: contain;
+    justify-content:space-between;
+    white-space: nowrap;
+    line-height: 25px;
+}
+.clock{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    object-fit: contain;
+    justify-content:space-between;
+    white-space: nowrap;
+    line-height: 25px;
+}
+.gift{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    object-fit: contain;
+    justify-content:space-between;
+    white-space: nowrap;
+    line-height: 25px;
+}
+.cap{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    object-fit: contain;
+    justify-content:space-between;
+    white-space: nowrap;
+    line-height: 25px;
+}
+.foot{
+    background: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    line-height: 45px;
+
+  
+}
+.footer2{
+    margin-bottom: 50px;
+}
+.foot1{
+    line-height: 20px;
+    padding-top: 50px;
+}
+.footer4{
+    display: flex;
+    gap: 20px;
+}
+
+.underline{
+    position: relative;
+    bottom: 15px;
+    border-bottom: 1px solid #000000;
+}
+.underline2{
+    margin: 0 auto;
+    position: relative;
+    bottom: 20px;
+    width: 1085px;
+    border-bottom: 1px solid #aeaeae;
+}
+
+.bottom{
+    padding: 0 0 60px 40px;
+}
